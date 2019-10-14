@@ -17,7 +17,7 @@ During the hypnosis the hypnotherapist is actually necessary to relax the indivi
 
 **Qualifications**
 
-There are actually, presently, absolutely no laws in the UK for the knowledge as well as registration of hypnotherapists. Nevertheless, you have to be more than twenty one years of age as living experience is actually seen as invaluable.
+There are actually, presently, absolutely no laws in the [UK](https://en.wikipedia.org/wiki/United_Kingdom) for the knowledge as well as registration of hypnotherapists. Nevertheless, you have to be more than twenty one years of age as living experience is actually seen as invaluable.
 
 Programs range from classroom training to internet courses. Nearly all of the certificated classes in hypnotherapy are supplied by private institutions, one particular qualification is actually the Hypnotherapy Practitioner Diploma,accredited by the General Hypnotherapy Standards Council.
 
